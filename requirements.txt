@@ -1,0 +1,5 @@
+gradio==4.41.1
+requests==2.31.0
+pymysql==1.1.0
+bcrypt==4.1.1
+python-dotenv==1.0.0
